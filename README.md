@@ -77,7 +77,7 @@
 </table>
 
 <p>
-  <sub>More public tools: <a href="https://github.com/web3xiaogong/yuqing-tampermonkey-collector"><code>yuqing-tampermonkey-collector</code></a> · <a href="https://github.com/web3xiaogong/automated-daily-workflow"><code>automated-daily-workflow</code></a></sub>
+  <sub>More public tools: <a href="https://github.com/web3xiaogong/tech-ip-radar"><code>tech-ip-radar</code></a> · <a href="https://github.com/web3xiaogong/ai-requirement-architect"><code>ai-requirement-architect</code></a> · <a href="https://github.com/web3xiaogong/x402-payment-demo"><code>x402-payment-demo</code></a> · <a href="https://github.com/web3xiaogong/yuqing-tampermonkey-collector"><code>yuqing-tampermonkey-collector</code></a> · <a href="https://github.com/web3xiaogong/automated-daily-workflow"><code>automated-daily-workflow</code></a></sub>
 </p>
 
 <br/>
