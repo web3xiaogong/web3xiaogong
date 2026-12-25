@@ -61,6 +61,14 @@
 
 <br/>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/web3xiaogong/web3xiaogong/output/github-snake-monograph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/web3xiaogong/web3xiaogong/output/github-snake-monograph-light.svg" />
+    <img src="https://raw.githubusercontent.com/web3xiaogong/web3xiaogong/output/github-snake-monograph-light.svg" width="900" alt="GitHub Contribution Snake" />
+  </picture>
+</p>
+
 ---
 
 <sub>

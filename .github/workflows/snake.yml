@@ -1,0 +1,35 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # Daily at 02:00 UTC (10:00 CST)
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate monograph-palette contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-monograph-light.svg?color_snake=#14161A&color_dots=#EAE6DC,#CBD6F6,#8BA4EE,#4F75E6,#2350D6
+            dist/github-snake-monograph-dark.svg?color_snake=#F4F2EC&color_dots=#161B22,#1B2C52,#1F4287,#2350D6,#60A5FA
+
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
