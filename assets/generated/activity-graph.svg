@@ -31,7 +31,7 @@
     <!-- Header -->
     <text x="28" y="30" fill="#00D9FF" font-size="11" letter-spacing="1.6" class="mono">07 // DEVELOPER_ACTIVITY · 31D</text>
     <text x="872" y="30" text-anchor="end" fill="#9BB0C7" font-size="10.5" class="mono">
-      31D: <tspan fill="#00FF9C" font-weight="700">8</tspan>  ·  ACTIVE: <tspan fill="#00D9FF" font-weight="700">5d</tspan>  ·  PEAK: <tspan fill="#C49BFF" font-weight="700">4</tspan>
+      31D: <tspan fill="#00FF9C" font-weight="700">9</tspan>  ·  ACTIVE: <tspan fill="#00D9FF" font-weight="700">5d</tspan>  ·  PEAK: <tspan fill="#C49BFF" font-weight="700">4</tspan>
     </text>
     <line x1="28" y1="42" x2="872" y2="42" stroke="#00D9FF" stroke-opacity="0.16" stroke-width="1"/>
 
@@ -40,11 +40,11 @@
     <text x="62.0" y="212.0" text-anchor="middle" fill="#6E7D94" font-size="9.5" class="mono">11-25</text><text x="222.0" y="212.0" text-anchor="middle" fill="#6E7D94" font-size="9.5" class="mono">12-01</text><text x="382.0" y="212.0" text-anchor="middle" fill="#6E7D94" font-size="9.5" class="mono">12-07</text><text x="542.0" y="212.0" text-anchor="middle" fill="#6E7D94" font-size="9.5" class="mono">12-13</text><text x="702.0" y="212.0" text-anchor="middle" fill="#6E7D94" font-size="9.5" class="mono">12-19</text><text x="862.0" y="212.0" text-anchor="middle" fill="#6E7D94" font-size="9.5" class="mono">12-25</text>
 
     <!-- Area & Line -->
-    <path d="M 62.0 192.0 L 88.7 192.0 L 115.3 192.0 L 142.0 192.0 L 168.7 192.0 L 195.3 192.0 L 222.0 192.0 L 248.7 192.0 L 275.3 192.0 L 302.0 192.0 L 328.7 192.0 L 355.3 192.0 L 382.0 192.0 L 408.7 192.0 L 435.3 192.0 L 462.0 76.0 L 488.7 192.0 L 515.3 192.0 L 542.0 192.0 L 568.7 192.0 L 595.3 192.0 L 622.0 192.0 L 648.7 192.0 L 675.3 192.0 L 702.0 163.0 L 728.7 192.0 L 755.3 163.0 L 782.0 192.0 L 808.7 163.0 L 835.3 192.0 L 862.0 163.0 L 862.0 192.0 L 62.0 192.0 Z" fill="url(#ag-area)"/>
-    <path d="M 62.0 192.0 L 88.7 192.0 L 115.3 192.0 L 142.0 192.0 L 168.7 192.0 L 195.3 192.0 L 222.0 192.0 L 248.7 192.0 L 275.3 192.0 L 302.0 192.0 L 328.7 192.0 L 355.3 192.0 L 382.0 192.0 L 408.7 192.0 L 435.3 192.0 L 462.0 76.0 L 488.7 192.0 L 515.3 192.0 L 542.0 192.0 L 568.7 192.0 L 595.3 192.0 L 622.0 192.0 L 648.7 192.0 L 675.3 192.0 L 702.0 163.0 L 728.7 192.0 L 755.3 163.0 L 782.0 192.0 L 808.7 163.0 L 835.3 192.0 L 862.0 163.0" fill="none" stroke="url(#ag-line)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M 62.0 192.0 L 88.7 192.0 L 115.3 192.0 L 142.0 192.0 L 168.7 192.0 L 195.3 192.0 L 222.0 192.0 L 248.7 192.0 L 275.3 192.0 L 302.0 192.0 L 328.7 192.0 L 355.3 192.0 L 382.0 192.0 L 408.7 192.0 L 435.3 192.0 L 462.0 76.0 L 488.7 192.0 L 515.3 192.0 L 542.0 192.0 L 568.7 192.0 L 595.3 192.0 L 622.0 192.0 L 648.7 192.0 L 675.3 192.0 L 702.0 163.0 L 728.7 192.0 L 755.3 163.0 L 782.0 192.0 L 808.7 163.0 L 835.3 192.0 L 862.0 134.0 L 862.0 192.0 L 62.0 192.0 Z" fill="url(#ag-area)"/>
+    <path d="M 62.0 192.0 L 88.7 192.0 L 115.3 192.0 L 142.0 192.0 L 168.7 192.0 L 195.3 192.0 L 222.0 192.0 L 248.7 192.0 L 275.3 192.0 L 302.0 192.0 L 328.7 192.0 L 355.3 192.0 L 382.0 192.0 L 408.7 192.0 L 435.3 192.0 L 462.0 76.0 L 488.7 192.0 L 515.3 192.0 L 542.0 192.0 L 568.7 192.0 L 595.3 192.0 L 622.0 192.0 L 648.7 192.0 L 675.3 192.0 L 702.0 163.0 L 728.7 192.0 L 755.3 163.0 L 782.0 192.0 L 808.7 163.0 L 835.3 192.0 L 862.0 134.0" fill="none" stroke="url(#ag-line)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 
     <!-- Points & Peak Label -->
-    <circle cx="462.0" cy="76.0" r="4.0" fill="#00FF9C" filter="url(#ag-glow)"/><circle cx="702.0" cy="163.0" r="2.5" fill="#00D9FF"/><circle cx="755.3" cy="163.0" r="2.5" fill="#00D9FF"/><circle cx="808.7" cy="163.0" r="2.5" fill="#00D9FF"/><circle cx="862.0" cy="163.0" r="2.5" fill="#00D9FF"/>
+    <circle cx="462.0" cy="76.0" r="4.0" fill="#00FF9C" filter="url(#ag-glow)"/><circle cx="702.0" cy="163.0" r="2.5" fill="#00D9FF"/><circle cx="755.3" cy="163.0" r="2.5" fill="#00D9FF"/><circle cx="808.7" cy="163.0" r="2.5" fill="#00D9FF"/><circle cx="862.0" cy="134.0" r="2.5" fill="#00D9FF"/>
     <text x="462.0" y="68.0" text-anchor="middle" fill="#00FF9C" font-size="10" class="mono">PEAK 4 (12-10)</text>
   </g>
 
