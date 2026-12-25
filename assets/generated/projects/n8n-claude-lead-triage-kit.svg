@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="438" height="132" viewBox="0 0 438 132" role="img" aria-label="n8n + Claude Lead Triage">
+  <title>n8n + Claude Lead Triage</title>
+  <defs>
+    <linearGradient id="pc-bg-n8n-claude-lead-triage-kit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B111E"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+    <clipPath id="pc-clip-n8n-claude-lead-triage-kit"><rect width="438" height="132" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <g clip-path="url(#pc-clip-n8n-claude-lead-triage-kit)">
+    <rect width="438" height="132" fill="url(#pc-bg-n8n-claude-lead-triage-kit)"/>
+    <rect x="0" y="0" width="3" height="132" fill="#00FF9C" opacity="0.88"/>
+
+    <!-- Badge -->
+    <rect x="342" y="16" width="76" height="18" rx="3" fill="#00FF9C" fill-opacity="0.12" stroke="#00FF9C" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="380" y="28.5" text-anchor="middle" fill="#00FF9C" font-size="9" letter-spacing="1" class="mono">ACTIVE</text>
+
+    <!-- Title & Desc -->
+    <text x="20" y="34" fill="#E6EDF3" font-size="16" font-weight="700" class="sans">n8n + Claude Lead Triage</text>
+    <text x="20" y="54" fill="#6E7D94" font-size="10.5" class="mono">n8n-claude-lead-triage-kit</text>
+    <text x="20" y="77" fill="#9BB0C7" font-size="11.5" class="sans">Zero-drop AI lead triage · idempotency, backoff &amp; DLQ alerts</text>
+
+    <!-- Tags -->
+    <rect x="20" y="94" width="62" height="20" rx="4" fill="#00FF9C" fill-opacity="0.09" stroke="#00FF9C" stroke-opacity="0.3" stroke-width="1"/><text x="51.0" y="107.5" text-anchor="middle" fill="#D2DCE8" font-size="9.5" class="mono">Python</text><rect x="90" y="94" width="83" height="20" rx="4" fill="#00FF9C" fill-opacity="0.09" stroke="#00FF9C" stroke-opacity="0.3" stroke-width="1"/><text x="131.5" y="107.5" text-anchor="middle" fill="#D2DCE8" font-size="9.5" class="mono">Claude AI</text><rect x="181" y="94" width="56" height="20" rx="4" fill="#00FF9C" fill-opacity="0.09" stroke="#00FF9C" stroke-opacity="0.3" stroke-width="1"/><text x="209.0" y="107.5" text-anchor="middle" fill="#D2DCE8" font-size="9.5" class="mono">n8n</text>
+
+    <!-- Live Metrics -->
+    <g class="mono" font-size="10.5" text-anchor="end">
+      <text x="418" y="108" fill="#8FA3BD"><tspan fill="#00D9FF">●</tspan> Python · <tspan fill="#00FF9C">★ 0</tspan> · <tspan fill="#9BB0C7">⑂ 0</tspan></text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="437" height="131" rx="10" fill="none" stroke="#00FF9C" stroke-opacity="0.24" stroke-width="1"/>
+  <g fill="none" stroke="#00FF9C" stroke-width="1.2" stroke-opacity="0.7">
+    <path d="M 424 1 L 437 1 L 437 14"/>
+    <path d="M 424 131 L 437 131 L 437 118"/>
+  </g>
+</svg>

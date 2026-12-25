@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-labelledby="foot-title foot-desc">
+  <title id="foot-title">Footer Wave and Digital Signature</title>
+  <desc id="foot-desc">Animated cyber wave footer for ZHANG XIUHAO (@web3xiaogong)</desc>
+  <defs>
+    <linearGradient id="f-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="100%" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="w-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="w-purple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="w-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.04"/>
+      <stop offset="50%" stop-color="#00FF9C" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0.04"/>
+    </linearGradient>
+    <clipPath id="f-clip"><rect width="900" height="156" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#f-clip)">
+    <rect width="900" height="156" fill="url(#f-bg)"/>
+
+    <!-- Layered Animated Sine Waves (SMIL for wide Camo compatibility) -->
+    <g>
+      <path d="M 0 112 Q 150 76 300 112 T 600 112 T 900 112 T 1200 112 T 1500 112 V 156 H 0 Z" fill="url(#w-purple)">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="18s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g>
+      <path d="M 0 120 Q 150 88 300 120 T 600 120 T 900 120 T 1200 120 T 1500 120 V 156 H 0 Z" fill="url(#w-cyan)">
+        <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g>
+      <path d="M 0 130 Q 150 108 300 130 T 600 130 T 900 130 T 1200 130 T 1500 130 V 156 H 0 Z" fill="url(#w-green)">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="11s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Digital Signature -->
+    <text x="450" y="54" text-anchor="middle" fill="#E6EDF3" font-size="14" letter-spacing="3.5" class="mono">ZHANG XIUHAO</text>
+    <text x="450" y="76" text-anchor="middle" fill="#00D9FF" font-size="11" letter-spacing="1.6" class="mono" opacity="0.85">@web3xiaogong · BUILDING IN PUBLIC</text>
+    <text x="450" y="96" text-anchor="middle" fill="#6E7D94" font-size="10" letter-spacing="1.4" class="mono">EOF // EXPLORE · BUILD · AUTOMATE</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="155" rx="12" fill="none" stroke="#00D9FF" stroke-opacity="0.18" stroke-width="1"/>
+</svg>

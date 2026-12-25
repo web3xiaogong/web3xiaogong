@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Tech Stack Matrix</title>
+  <desc id="stack-desc">Core technologies across Languages, Backend and Ops, Web3, and AI Automation</desc>
+  <defs>
+    <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+    <pattern id="st-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#00D9FF" stroke-width="0.6" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="st-clip"><rect width="900" height="224" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#st-clip)">
+    <rect width="900" height="224" fill="url(#st-bg)"/>
+    <rect width="900" height="224" fill="url(#st-grid)"/>
+
+    <!-- Header -->
+    <text x="28" y="31" fill="#00D9FF" font-size="11" letter-spacing="1.6" class="mono">03 // TECH_STACK_MATRIX</text>
+    <text x="872" y="31" text-anchor="end" fill="#6E7D94" font-size="10.5" letter-spacing="1.1" class="mono">SELF-HOSTED SVG · ZERO EXTERNAL DEPS</text>
+    <line x1="28" y1="42" x2="872" y2="42" stroke="#00D9FF" stroke-opacity="0.16" stroke-width="1"/>
+
+    <!-- Row 1: Languages -->
+    <g class="mono">
+      <rect x="28" y="60" width="3" height="24" fill="#00D9FF"/>
+      <text x="40" y="76" fill="#9BB0C7" font-size="11" letter-spacing="1">LANGUAGES</text>
+
+      <rect x="176" y="58" width="112" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="192" cy="72" r="3" fill="#00D9FF"/><text x="203" y="76" fill="#E6EDF3" font-size="11.5">Python</text>
+
+      <rect x="298" y="58" width="128" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="314" cy="72" r="3" fill="#38BDF8"/><text x="325" y="76" fill="#E6EDF3" font-size="11.5">TypeScript</text>
+
+      <rect x="436" y="58" width="128" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="452" cy="72" r="3" fill="#FACC15"/><text x="463" y="76" fill="#E6EDF3" font-size="11.5">JavaScript</text>
+
+      <rect x="574" y="58" width="94" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="590" cy="72" r="3" fill="#FB923C"/><text x="601" y="76" fill="#E6EDF3" font-size="11.5">Rust</text>
+
+      <rect x="678" y="58" width="102" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="694" cy="72" r="3" fill="#00FF9C"/><text x="705" y="76" fill="#E6EDF3" font-size="11.5">Bash/PS</text>
+    </g>
+
+    <!-- Row 2: Backend & Infra -->
+    <g class="mono">
+      <rect x="28" y="100" width="3" height="24" fill="#00FF9C"/>
+      <text x="40" y="116" fill="#9BB0C7" font-size="11" letter-spacing="1">BACKEND / OPS</text>
+
+      <rect x="176" y="98" width="112" height="28" rx="5" fill="#0E1626" stroke="#00FF9C" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="192" cy="112" r="3" fill="#00FF9C"/><text x="203" y="116" fill="#E6EDF3" font-size="11.5">FastAPI</text>
+
+      <rect x="298" y="98" width="102" height="28" rx="5" fill="#0E1626" stroke="#00FF9C" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="314" cy="112" r="3" fill="#00FF9C"/><text x="325" y="116" fill="#E6EDF3" font-size="11.5">Linux</text>
+
+      <rect x="410" y="98" width="84" height="28" rx="5" fill="#0E1626" stroke="#00FF9C" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="426" cy="112" r="3" fill="#FB7185"/><text x="437" y="116" fill="#E6EDF3" font-size="11.5">Git</text>
+
+      <rect x="504" y="98" width="106" height="28" rx="5" fill="#0E1626" stroke="#00FF9C" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="520" cy="112" r="3" fill="#38BDF8"/><text x="531" y="116" fill="#E6EDF3" font-size="11.5">Docker</text>
+
+      <rect x="620" y="98" width="144" height="28" rx="5" fill="#0E1626" stroke="#00FF9C" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="636" cy="112" r="3" fill="#A855F7"/><text x="647" y="116" fill="#E6EDF3" font-size="11.5">PostgreSQL</text>
+
+      <rect x="774" y="98" width="98" height="28" rx="5" fill="#0E1626" stroke="#00FF9C" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="790" cy="112" r="3" fill="#00D9FF"/><text x="801" y="116" fill="#E6EDF3" font-size="11.5">CI/CD</text>
+    </g>
+
+    <!-- Row 3: Web3 -->
+    <g class="mono">
+      <rect x="28" y="140" width="3" height="24" fill="#A855F7"/>
+      <text x="40" y="156" fill="#9BB0C7" font-size="11" letter-spacing="1">WEB3 SYSTEMS</text>
+
+      <rect x="176" y="138" width="134" height="28" rx="5" fill="#0E1626" stroke="#A855F7" stroke-opacity="0.34" stroke-width="1"/>
+      <circle cx="192" cy="152" r="3" fill="#A855F7"/><text x="203" y="156" fill="#E6EDF3" font-size="11.5">EVM / BSC</text>
+
+      <rect x="320" y="138" width="108" height="28" rx="5" fill="#0E1626" stroke="#A855F7" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="336" cy="152" r="3" fill="#00FF9C"/><text x="347" y="156" fill="#E6EDF3" font-size="11.5">Solana</text>
+
+      <rect x="438" y="138" width="128" height="28" rx="5" fill="#0E1626" stroke="#A855F7" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="454" cy="152" r="3" fill="#00D9FF"/><text x="465" y="156" fill="#E6EDF3" font-size="11.5">ethers.js</text>
+
+      <rect x="576" y="138" width="96" height="28" rx="5" fill="#0E1626" stroke="#A855F7" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="592" cy="152" r="3" fill="#C49BFF"/><text x="603" y="156" fill="#E6EDF3" font-size="11.5">viem</text>
+
+      <rect x="682" y="138" width="160" height="28" rx="5" fill="#0E1626" stroke="#A855F7" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="698" cy="152" r="3" fill="#00FF9C"/><text x="709" y="156" fill="#E6EDF3" font-size="11.5">DeFi Automation</text>
+    </g>
+
+    <!-- Row 4: AI & Automation -->
+    <g class="mono">
+      <rect x="28" y="180" width="3" height="24" fill="#00D9FF"/>
+      <text x="40" y="196" fill="#9BB0C7" font-size="11" letter-spacing="1">AI &amp; AGENTS</text>
+
+      <rect x="176" y="178" width="126" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="192" cy="192" r="3" fill="#A855F7"/><text x="203" y="196" fill="#E6EDF3" font-size="11.5">AI Agents</text>
+
+      <rect x="312" y="178" width="132" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="328" cy="192" r="3" fill="#00D9FF"/><text x="339" y="196" fill="#E6EDF3" font-size="11.5">Claude API</text>
+
+      <rect x="454" y="178" width="114" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="470" cy="192" r="3" fill="#00FF9C"/><text x="481" y="196" fill="#E6EDF3" font-size="11.5">OpenAI</text>
+
+      <rect x="578" y="178" width="84" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="594" cy="192" r="3" fill="#FB923C"/><text x="605" y="196" fill="#E6EDF3" font-size="11.5">n8n</text>
+
+      <rect x="672" y="178" width="136" height="28" rx="5" fill="#0E1626" stroke="#00D9FF" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="688" cy="192" r="3" fill="#38BDF8"/><text x="699" y="196" fill="#E6EDF3" font-size="11.5">Data Pipelines</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="223" rx="12" fill="none" stroke="#00D9FF" stroke-opacity="0.2" stroke-width="1"/>
+  <g fill="none" stroke="#00D9FF" stroke-width="1.5" stroke-opacity="0.72">
+    <path d="M 1 16 L 1 1 L 16 1"/>
+    <path d="M 884 1 L 899 1 L 899 16"/>
+    <path d="M 1 208 L 1 223 L 16 223"/>
+    <path d="M 884 223 L 899 223 L 899 208"/>
+  </g>
+</svg>
